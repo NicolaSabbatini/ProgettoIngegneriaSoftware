@@ -1,0 +1,54 @@
+{
+  "sofixx": {
+    "name": "sofia",
+    "surname": "santoni",
+    "email": "sofia90@gmail.com",
+    "username": "sofixx",
+    "password": "9b0acb4cffdb9c827103a899a4041649f6681d443710ed970d9ee59dca2b208c",
+    "luogo": "ancona",
+    "telefono": "9276582",
+    "data": "17/09/2025",
+    "ruolo": "cliente",
+    "created_at": "2025-08-09 17:08:25",
+    "login_time": "2025-09-17 13:29:24"
+  },
+  "Abbo": {
+    "name": "Christian",
+    "surname": "Abbondanzieri",
+    "email": "christian.abbondanzieri.ab@gmail.com",
+    "username": "Abbo",
+    "password": "5e884898da28047151d0e56f8dc6292773603d0d6aabbdd62a11ef721d1542d8",
+    "luogo": "Urbino",
+    "telefono": "3519083241",
+    "data": "17/09/2025",
+    "ruolo": "cliente",
+    "created_at": "2025-08-26 15:39:39",
+    "login_time": "2025-09-17 13:30:04"
+  },
+  "admin": {
+    "name": "Admin",
+    "surname": "Admin",
+    "email": "admin@gmail.com",
+    "username": "admin",
+    "password": "d82494f05d6917ba02f7aaa29689ccb444bb73f20380876cb05d1f37537b7892",
+    "luogo": "Roma",
+    "telefono": "3334445556",
+    "data": "17/09/2025",
+    "ruolo": "amministratore",
+    "created_at": "2025-08-26 15:39:39",
+    "login_time": "2025-09-17 13:26:35"
+  },
+  "spiderman": {
+    "name": "peter",
+    "surname": "parker",
+    "email": "pp@gmail.com",
+    "username": "spiderman",
+    "password": "f08f448a5e7a9dc3619bb7c129f6a7d5fc6af002cea17ad71dfdc1c68f4d4e0e",
+    "luogo": "new york",
+    "telefono": "323232323",
+    "data": "17/09/2025",
+    "ruolo": "cliente",
+    "created_at": "2025-09-03 19:12:01",
+    "login_time": "2025-09-17 13:28:19"
+  }
+}
